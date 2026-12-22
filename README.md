@@ -11,9 +11,9 @@
 ## 2. Thành viên & phân công
 | Thành viên | Phụ trách | Sản phẩm chính |
 | :--- | :--- | :--- |
-| Nguyễn Mạnh Tùng (Thành viên A) | Dữ liệu, tiền xử lý & quản lý repo | `01_cleaning.ipynb`, `du_lieu/spotify_clean.csv`, `README.md` |
-| Thành viên B | Truy vấn & tổng hợp (≥ 10 câu hỏi), biểu đồ tổng quan, slide | `02_queries.ipynb`, slide trình bày |
-| Thành viên C | EDA (≥ 5 biểu đồ toàn nhóm), nhận xét, kết luận & hạn chế, báo cáo | `03_eda_conclusion.ipynb`, báo cáo (5–8 trang) |
+| Nguyễn Mạnh Tùng (A55120) | Dữ liệu, tiền xử lý & quản lý repo | `01_cleaning.ipynb`, `du_lieu/spotify_clean.csv`, `README.md` |
+| Doãn Minh Tuấn (A52459) | Truy vấn & tổng hợp (≥ 10 câu hỏi), biểu đồ tổng quan, slide | `02_queries.ipynb`, slide trình bày |
+| Lưu Manh Quang (A53638) | EDA (≥ 5 biểu đồ toàn nhóm), nhận xét, kết luận & hạn chế, báo cáo | `03_eda_conclusion.ipynb`, báo cáo (5–8 trang) |
 
 ## 3. Cấu trúc repository
 ```text
