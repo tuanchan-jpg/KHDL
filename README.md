@@ -1,14 +1,30 @@
-## Cấu trúc repository
+# Phân tích dữ liệu bài hát Spotify (Dataset 05) — Lập trình Khoa học Dữ liệu
+
+## 1. Giới thiệu đề tài
+- **Học phần:** Lập trình Khoa học Dữ liệu
+- **Chủ đề:** Đọc, xử lý, truy vấn và phân tích khám phá (EDA) dữ liệu thực tế bằng Python (không bắt buộc mô hình học máy).
+- **Nguồn dữ liệu:** Spotify Tracks Dataset (Kaggle — Dataset 05).
+- **Dữ liệu đã làm sạch chung:** `du_lieu/spotify_clean.csv` (**113.549 dòng × 22 cột**, 0 giá trị thiếu, 0 dòng trùng lặp hoàn toàn, **89.740 `track_id` duy nhất**).
+  - Thuộc tính bổ sung: `duration_min` (`duration_ms / 60000`), `popularity_group` (`Thấp` 0–30, `Trung bình` 31–60, `Cao` 61–100). Cột `tempo_group` được tạo trực tiếp trong notebook truy vấn.
+  - Link raw tham chiếu: `https://raw.githubusercontent.com/tuanchan-jpg/KHDL/main/du_lieu/spotify_clean.csv`
+
+## 2. Thành viên & phân công
+| Thành viên | Phụ trách | Sản phẩm chính |
+| :--- | :--- | :--- |
+| Nguyễn Mạnh Tùng (Thành viên A) | Dữ liệu, tiền xử lý & quản lý repo | `01_cleaning.ipynb`, `du_lieu/spotify_clean.csv`, `README.md` |
+| Thành viên B | Truy vấn & tổng hợp (≥ 10 câu hỏi), biểu đồ tổng quan, slide | `02_queries.ipynb`, slide trình bày |
+| Thành viên C | EDA (≥ 5 biểu đồ toàn nhóm), nhận xét, kết luận & hạn chế, báo cáo | `03_eda_conclusion.ipynb`, báo cáo (5–8 trang) |
+
+## 3. Cấu trúc repository
 ```text
 KHDL/
 ├── README.md
 ├── du_lieu/
-│   └── spotify_clean.csv          # File làm sạch chung (113.549 dòng x 22 cột)
-├── data/
-│   └── raw/
-│       └── dataset.csv            # Dữ liệu gốc (hoặc ghi chú link tải Kaggle)
-├── 01_cleaning.ipynb              # Thành viên A (Nguyễn Mạnh Tùng)
-├── 02_queries.ipynb               # Thành viên B
-├── 03_eda_conclusion.ipynb        # Thành viên C
-├── bao_cao/                       # Báo cáo 5–8 trang & slide (nếu đẩy lên repo)
-└── powerbi/                       # Tùy chọn: file .pbix + hướng dẫn kết nối
+│   └── spotify_clean.csv
+├── notebooks/
+│   ├── 01_cleaning.ipynb
+│   ├── 02_queries.ipynb
+│   └── 03_eda_conclusion.ipynb
+└── bao_cao/
+    ├── bao_cao_spotify.pdf
+    └── slide_spotify.pptx
