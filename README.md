@@ -6,7 +6,7 @@
 - **Nguồn dữ liệu:** Spotify Tracks Dataset (Kaggle — Dataset 05).
 - **Dữ liệu đã làm sạch chung:** `du_lieu/spotify_clean.csv` (**113.549 dòng × 22 cột**, 0 giá trị thiếu, 0 dòng trùng lặp hoàn toàn, **89.740 `track_id` duy nhất**).
   - Thuộc tính bổ sung: `duration_min` (`duration_ms / 60000`), `popularity_group` (`Thấp` 0–30, `Trung bình` 31–60, `Cao` 61–100). Cột `tempo_group` được tạo trực tiếp trong notebook truy vấn.
-  - Link raw tham chiếu: `https://raw.githubusercontent.com/tuanchan-jpg/KHDL/main/du_lieu/spotify_clean.csv`
+  - Link tham chiếu: `https://raw.githubusercontent.com/tuanchan-jpg/KHDL/main/du_lieu/spotify_clean.csv`
 
 ## 2. Thành viên & phân công
 | Thành viên | Phụ trách | Sản phẩm chính |
