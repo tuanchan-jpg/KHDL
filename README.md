@@ -17,12 +17,17 @@ Kho lưu trữ này tài liệu hóa quy trình xử lý, ghép bảng, kiểm s
 ```text
 KHDL/
 ├── README.md                         # Tài liệu tổng quan repo
-└── thuchanh/
-    ├── cau_hoi_truy_van (1).ipynb   # Notebook chính: 10 câu hỏi truy vấn, đối chiếu & biểu đồ
-    ├── tung.ipynb                    # Notebook thực hành bổ sung
-    ├── ket-luan.docx                 # Báo cáo kết luận / tổng hợp
-    ├── Raw/                          # Các bảng CSV gốc của Olist
-    └── clean file/                   # Dữ liệu đã làm sạch (df_clean, df_review, ...)
+├── Raw/                          # Các bảng CSV gốc của Olist
+|   ├── olist_customers_dataset.csv
+|   ├── olist_order_items_dataset.csv
+|   ├── olist_order_reviews_dataset.csv
+|   └── olist_orders_dataset.csv
+├── clean file/                   # Dữ liệu đã làm sạch (df_clean, df_review, ...)
+├── thuchanh/
+|    ├── tung.ipynb                    # Notebook thực hành bổ sung
+|    ├── cau_hoi_truy_van (1).ipynb    # Notebook chính: 10 câu hỏi truy vấn, đối chiếu & biểu đồ
+|    └── ket-luan.docx                 # Báo cáo kết luận / tổng hợp
+└── Olist_Dashboard.pbip               #Power BI
 ```
 
 ## 3. Quy Trình Ghép Bảng & Kiểm Soát Chống Đếm Lặp
