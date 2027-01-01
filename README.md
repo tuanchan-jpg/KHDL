@@ -25,7 +25,7 @@ KHDL/
 ├── clean file/                   # Dữ liệu đã làm sạch (df_clean, df_review, ...)
 |    └── olist_clean.csv
 ├── thuchanh/
-|    ├── tung.ipynb                    # Notebook thực hành bổ sung
+|    ├── lam_sach.ipynb                    # Notebook thực hành bổ sung
 |    ├── cau_hoi_truy_van (1).ipynb    # Notebook chính: 10 câu hỏi truy vấn, đối chiếu & biểu đồ
 |    └── ket-luan.docx                 # Báo cáo kết luận / tổng hợp
 └── Olist_Dashboard.pbip               #Power BI
